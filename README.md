@@ -1,17 +1,93 @@
 # Hi, I'm Dmytro 👋
 
-QA / SDET with 6+ years of experience in automation testing.
-Specialized in building and maintaining test frameworks for UI and API testing,
-with strong CI/CD and cloud background.
+DevOps Engineer / Automation Engineer with 6+ years of experience working in cloud-based environments.
 
-## 🔍 Core expertise
-- Test Automation: Python, Playwright, pytest, Cypress
-- CI/CD: Jenkins, GitHub Actions, AWS
-- API & UI testing, logs & monitoring (Splunk, Datadog)
-- Docker, basic Kubernetes
-- Mentoring and process improvements
+Background in test automation and platform tooling with strong experience in CI/CD, containerized systems, and automation using Python. Recently focused on DevOps practices including infrastructure automation, Kubernetes, and monitoring.
 
-## 🧪 Featured Automation Projects
-- Playwright + Pytest automation framework with CI
-- Jenkins pipeline for test execution
-- API & UI test examples (Python / JS)
+---
+
+## 🚀 Core Expertise
+
+**DevOps & Cloud**
+- AWS, Azure
+- Docker, Kubernetes
+- Terraform
+- Linux, Shell scripting
+
+**CI/CD**
+- GitHub Actions
+- Jenkins
+- Automated build and deployment pipelines
+
+**Monitoring & Observability**
+- Prometheus
+- Grafana
+- Datadog
+- Splunk
+
+**Programming / Automation**
+- Python
+- JavaScript
+- Bash
+
+**Data Platforms**
+- Apache Airflow
+- Apache Spark
+
+---
+
+## 🧪 Automation & DevOps Projects
+
+### CI/CD Automation Pipeline
+Automated testing and validation pipeline using GitHub Actions.
+
+Technologies:
+- GitHub Actions
+- Docker
+- Python
+- pytest
+
+Features:
+- automatic pipeline trigger on pull request
+- test execution and reporting
+- containerized test environment
+
+---
+
+### Playwright Automation Framework
+End-to-end automation framework for UI and API testing.
+
+Technologies:
+- Playwright
+- Python
+- pytest
+
+Features:
+- UI + API test coverage
+- reusable test architecture
+- CI integration
+
+---
+
+### Data Pipeline Testing (Airflow + Spark)
+Automation framework for validating ETL workflows.
+
+Technologies:
+- Apache Airflow
+- Apache Spark
+- AWS S3
+- Python
+
+Features:
+- validation of ETL pipelines
+- automated dataset checks
+- CI pipeline integration
+
+---
+
+## 🛠 Currently Learning
+
+- Kubernetes infrastructure
+- Terraform infrastructure as code
+- Monitoring with Prometheus & Grafana
+- Cloud architecture
